@@ -12,7 +12,7 @@
             })
         })
 
-        closeMenu.addEventListener ('Click', () => {
+        closeMenu.addEventListener ('click', () => {
             menu.style.opacity = '0'
 
             menu.style.right =(menu.offsetWidth * -1) + 'px'
